@@ -6,9 +6,9 @@ Question-first peer-tutoring material for the two RS I radiology lectures: **Rad
 
 | | Link |
 |---|---|
-| **Student deck** (shown in the video) | https://punnawit9285.github.io/rs-radiology-peer-tutoring/student.html |
-| **Tutor deck** (second screen: answers, Thai notes, script) | https://punnawit9285.github.io/rs-radiology-peer-tutoring/tutor.html |
-| **Student handout PDF** | https://punnawit9285.github.io/rs-radiology-peer-tutoring/student.pdf?v=f43f92ee |
+| **Student deck** (shown in the video) | https://kaopunnawit.github.io/rs-radiology-peer-tutoring/student.html |
+| **Tutor deck** (second screen: answers, Thai notes, script) | https://kaopunnawit.github.io/rs-radiology-peer-tutoring/tutor.html |
+| **Student handout PDF** | https://kaopunnawit.github.io/rs-radiology-peer-tutoring/student.pdf?v=27d898ba |
 
 Open the student and tutor decks in the same browser and tick *Follow student* in the tutor deck: it jumps to whatever card the student deck shows.
 
@@ -47,4 +47,4 @@ tools/pdf.sh       # student.pdf: two headless-Chrome passes for real page numbe
                    # it embeds 800 px print copies of the figures (dist/pimg/, not committed)
 ```
 
-Content lives in `data/<section>.js` (cards and questions), `src/thai-data.js` (Thai bullets, key points, section intros; shared by both decks and the PDF), `src/thai-explain.js`, `src/tutor-notes.js` and `src/tutor-script.js`. The engine is adapted from [cvs-peer-tutoring](https://github.com/Punnawit9285/cvs-peer-tutoring).
+Content lives in `data/<section>.js` (cards and questions), `src/thai-data.js` (Thai bullets, key points, section intros; shared by both decks and the PDF), `src/thai-explain.js`, `src/tutor-notes.js` and `src/tutor-script.js`. The engine is adapted from [cvs-peer-tutoring](https://github.com/KAOPUNnawit/cvs-peer-tutoring).
